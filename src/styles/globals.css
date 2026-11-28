@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, sans-serif;
+    --font-playfair: 'Playfair Display', Georgia, serif;
+    --font-amiri: 'Amiri', system-ui, sans-serif;
+  }
+
+  * {
+    @apply border-sahara-200;
+  }
+
+  html {
+    @apply scroll-smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-sahara-50 text-sahara-900 font-sans;
+  }
+
+  /* Focus visible pour accessibilité */
+  :focus-visible {
+    @apply outline-none ring-2 ring-zellige-500 ring-offset-2 ring-offset-sahara-50;
+  }
+
+  /* Sélection de texte */
+  ::selection {
+    @apply bg-zellige-200 text-zellige-900;
+  }
+
+  /* Scrollbar personnalisée */
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-sahara-100;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-sahara-300 rounded-full hover:bg-sahara-400;
+  }
+
+  /* Animations respectant prefers-reduced-motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Conteneur principal */
+  .container-main {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Boutons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-4 font-medium text-sahara-50 bg-terracotta-600 rounded-full
+           transition-all duration-300 ease-[cubic-bezier(0.19,1,0.22,1)]
+           hover:bg-terracotta-700 hover:shadow-strong hover:-translate-y-0.5
+           active:scale-[0.98] active:translate-y-0
+           focus-visible:ring-2 focus-visible:ring-terracotta-500 focus-visible:ring-offset-2
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:transform-none;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-4 font-medium text-terracotta-600 bg-transparent border-2 border-terracotta-600 rounded-full
+           transition-all duration-300 ease-[cubic-bezier(0.19,1,0.22,1)]
+           hover:bg-terracotta-50 hover:shadow-soft hover:-translate-y-0.5
+           active:scale-[0.98] active:translate-y-0
+           focus-visible:ring-2 focus-visible:ring-terracotta-500 focus-visible:ring-offset-2
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:transform-none;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 font-medium text-sahara-700 bg-transparent
+           transition-all duration-300 ease-[cubic-bezier(0.19,1,0.22,1)]
+           hover:bg-sahara-100 hover:text-sahara-900
+           active:scale-[0.98]
+           focus-visible:ring-2 focus-visible:ring-sahara-400 focus-visible:ring-offset-2;
+  }
+
+  /* Cartes */
+  .card-base {
+    @apply bg-white rounded-2xl shadow-soft border border-sahara-100 overflow-hidden
+           transition-all duration-300 ease-[cubic-bezier(0.19,1,0.22,1)]
+           hover:shadow-medium hover:-translate-y-1;
+  }
+
+  .card-elevated {
+    @apply bg-white rounded-2xl shadow-strong border border-sahara-100 overflow-hidden
+           transition-all duration-300 ease-[cubic-bezier(0.19,1,0.22,1)]
+           hover:shadow-strong hover:-translate-y-2;
+  }
+
+  /* Inputs */
+  .input-base {
+    @apply w-full px-4 py-3.5 text-sahara-900 bg-white border border-sahara-300 rounded-xl
+           placeholder:text-sahara-400
+           transition-all duration-200
+           focus:border-terracotta-500 focus:ring-2 focus:ring-terracotta-500/20 focus:outline-none
+           disabled:bg-sahara-100 disabled:cursor-not-allowed;
+  }
+
+  .label-base {
+    @apply block mb-2 font-medium text-sahara-700;
+  }
+
+  /* Titres */
+  .heading-display {
+    @apply font-display text-display-xl text-sahara-900 tracking-tight;
+  }
+
+  .heading-h1 {
+    @apply font-display text-display-lg text-sahara-900 tracking-tight;
+  }
+
+  .heading-h2 {
+    @apply font-display text-display-md text-sahara-900 tracking-tight;
+  }
+
+  .heading-h3 {
+    @apply font-display text-display-sm text-sahara-900 tracking-tight;
+  }
+
+  .heading-h4 {
+    @apply font-display text-heading-xl text-sahara-900;
+  }
+
+  /* Textes */
+  .text-lead {
+    @apply text-body-lg text-sahara-600;
+  }
+
+  .text-body {
+    @apply text-base text-sahara-700 leading-relaxed;
+  }
+
+  .text-muted {
+    @apply text-sm text-sahara-500;
+  }
+
+  .text-caption {
+    @apply text-xs text-sahara-500 uppercase tracking-wider;
+  }
+
+  /* Liens */
+  .link-base {
+    @apply text-terracotta-600 font-medium underline underline-offset-2 decoration-terracotta-300
+           hover:decoration-terracotta-600 transition-colors duration-200;
+  }
+}
+
+@layer utilities {
+  /* Animations d'entrée */
+  .animate-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.7s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+
+  /* Gradient text */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-terracotta-600 to-zellige-600;
+  }
+
+  /* Glass morphism */
+  .glass {
+    @apply bg-white/80 backdrop-blur-lg border border-white/20;
+  }
+
+  .glass-dark {
+    @apply bg-sahara-900/80 backdrop-blur-lg border border-sahara-700/50;
+  }
+
+  /* Masque d'image pour reveal */
+  .clip-reveal {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  .clip-revealed {
+    clip-path: inset(0 0 0 0);
+  }
+}

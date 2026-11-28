@@ -1,0 +1,584 @@
+{
+  "header": {
+    "nav": {
+      "home": "Home",
+      "retreats": "Retreats",
+      "villa": "The Villa",
+      "virtualTour": "Virtual Tour",
+      "contact": "Contact & Booking",
+      "about": "About Us",
+      "bookNow": "Book Now"
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Sakina Rahma - Retreat Villa in Morocco",
+      "description": "Luxury retreat villa in Morocco's Ourika Valley. Women-only stays, wellness retreats and private rental. Hammam, pool, Atlas Mountains views.",
+      "ogTitle": "Sakina Rahma - Retreat Villa in Morocco",
+      "ogDescription": "Luxury retreat villa in the Ourika Valley. Women-only stays, retreats and private rental."
+    },
+    "hero": {
+      "badge": "Ourika Valley • Morocco",
+      "title": "Slow down. Recharge. Return to yourself.",
+      "subtitle": "An exceptional retreat villa in the heart of the Ourika Valley, facing the Atlas Mountains. Traditional hammam, pool, landscaped gardens — the perfect setting for your women-only stays and personalized retreats.",
+      "cta": {
+        "primary": "Discover Retreats",
+        "secondary": "360° Virtual Tour"
+      },
+      "features": {
+        "nature": "Preserved Nature",
+        "hammam": "Traditional Hammam",
+        "atlas": "Atlas Mountains View",
+        "wellness": "Holistic Wellness"
+      },
+      "scrollDown": "Scroll Down"
+    },
+    "quickLinks": {
+      "title": "Explore Sakina Rahma",
+      "subtitle": "Four ways to discover your next retreat",
+      "retreats": {
+        "label": "Our Retreats",
+        "desc": "Guided programs for your transformation"
+      },
+      "villa": {
+        "label": "The Villa",
+        "desc": "Rooms, amenities and living spaces"
+      },
+      "virtualTour": {
+        "label": "360° Tour",
+        "desc": "Explore every space as if you were there"
+      },
+      "contact": {
+        "label": "Book Now",
+        "desc": "Contact us to arrange your stay"
+      }
+    },
+    "upcomingRetreats": {
+      "title": "Upcoming Retreats",
+      "subtitle": "Limited spots for an intimate and personalized experience",
+      "viewAll": "View all retreats",
+      "spots": "{current}/{max} spots",
+      "perPerson": "/ person",
+      "discover": "Discover",
+      "prevRetreat": "Previous retreat",
+      "nextRetreat": "Next retreat",
+      "retreat": "Retreat"
+    },
+    "stats": {
+      "title": "Our journey in numbers",
+      "subtitle": "Years of experience at the service of your well-being",
+      "retreats": "Retreats organized",
+      "women": "Women accompanied",
+      "satisfaction": "Satisfaction",
+      "experience": "Years of experience"
+    },
+    "testimonials": {
+      "title": "They share their experience",
+      "subtitle": "Authentic testimonials from transformed women",
+      "prevTestimonial": "Previous testimonial",
+      "nextTestimonial": "Next testimonial",
+      "testimonialNavigation": "Testimonial navigation",
+      "testimonial": "Testimonial"
+    },
+    "cta": {
+      "badge": "Ready to start your journey?",
+      "title": "Your retreat starts here",
+      "subtitle": "Join us for a unique transformation experience in an exceptional setting.",
+      "cta": {
+        "primary": "View Retreats",
+        "secondary": "Virtual Tour"
+      },
+      "guarantee": "Free cancellation up to 30 days • Secure payment • Personalized support"
+    }
+  },
+  "footer": {
+    "description": "Sakina Rahma welcomes you in a haven of peace in the heart of Morocco, for stays of personal transformation and reconnection to self.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact",
+    "quick": {
+      "home": "Home",
+      "retreats": "Retreats",
+      "villa": "The Villa",
+      "virtualTour": "Virtual Tour",
+      "contact": "Contact & Booking",
+      "about": "About Us"
+    },
+    "address": {
+      "line1": "Douar Tizgui, Ourika Valley",
+      "line2": "Marrakech, Morocco"
+    },
+    "phone": "+212 6 00 00 00 00",
+    "newsletter": {
+      "title": "Stay Informed",
+      "description": "Receive our retreat dates, exclusive offers and wellness inspirations.",
+      "emailLabel": "Your email",
+      "placeholder": "your@email.com",
+      "subscribe": "Subscribe",
+      "privacy": "No spam, unsubscribe in one click."
+    },
+    "legal": {
+      "terms": "Legal Notice",
+      "privacy": "Privacy Policy",
+      "cookies": "Cookies"
+    },
+    "copyright": "Sakina Rahma",
+    "rightsReserved": "All rights reserved"
+  },
+  "virtualTour": {
+    "meta": {
+      "title": "360° Virtual Tour - Sakina Rahma",
+      "description": "Explore the Sakina Rahma villa with an immersive 360° virtual tour. Lounge, bedrooms, terrace, garden, hammam and pool - discover every space as if you were there.",
+      "ogTitle": "360° Virtual Tour - Sakina Rahma",
+      "ogDescription": "Explore the Sakina Rahma villa with an immersive 360° virtual tour."
+    },
+    "loading": "Loading virtual tour...",
+    "viewer": "Villa virtual tour",
+    "hotspot": {
+      "info": "Information",
+      "navigate": "Navigate to"
+    },
+    "controls": {
+      "gyroscope": "Gyroscope",
+      "autoRotate": "Auto Rotate",
+      "fullscreen": "Fullscreen"
+    },
+    "sceneSelector": "Select Scene",
+    "minimap": "Map",
+    "hero": {
+      "title": "360° Virtual Tour",
+      "subtitle": "Explore every corner of the villa as if you were there. Navigate between spaces, discover details and imagine your stay."
+    },
+    "currentSceneInfo": {
+      "title": "Current Space",
+      "defaultDescription": "Select a space in the navigation or click on hotspots in the tour to learn more."
+    },
+    "sidebar": {
+      "navigation": "Navigation",
+      "highlights": "Highlights",
+      "scenes": {
+        "salon": "Main Lounge",
+        "chambre1": "Atlas Room",
+        "terrasse": "Panoramic Terrace",
+        "jardin": "Garden & Pool",
+        "hammam": "Traditional Hammam"
+      },
+      "bookCTA": {
+        "title": "Ready to Book?",
+        "description": "Loved the tour? Contact us to arrange your stay.",
+        "button": "Book My Stay"
+      }
+    },
+    "highlights": {
+      "hammam": "Traditional tadelakt hammam",
+      "pool": "Heated infinity pool",
+      "atlasView": "Panoramic Atlas Mountains view",
+      "terrace": "Spacious terrace with dining area",
+      "garden": "Mediterranean landscaped gardens"
+    },
+    "howItWorks": {
+      "title": "How to Navigate",
+      "subtitle": "An intuitive experience on all your devices",
+      "steps": {
+        "drag": {
+          "title": "Drag to Look Around",
+          "desc": "Click and drag with your mouse to explore 360°"
+        },
+        "touch": {
+          "title": "Touch on Mobile",
+          "desc": "Swipe your finger across the screen to move around"
+        },
+        "gyro": {
+          "title": "Gyroscope Mode",
+          "desc": "Enable gyroscope and move your phone to look around"
+        }
+      }
+    },
+    "close": "Close"
+  },
+  "villa": {
+    "meta": {
+      "title": "The Villa - Sakina Rahma",
+      "description": "Discover the Sakina Rahma villa: exceptional rooms, luxury amenities, landscaped exteriors and wellness area with traditional hammam."
+    },
+    "hero": {
+      "title": "The Sakina Rahma Villa",
+      "subtitle": "A luxury haven in the heart of the Ourika Valley, where every detail is designed for your comfort and well-being."
+    },
+    "sections": {
+      "chambres": {
+        "title": "Rooms & Suites",
+        "desc": "Four exceptional rooms with Atlas views, premium bedding and private bathrooms."
+      },
+      "equipements": {
+        "title": "Amenities",
+        "desc": "Fully equipped kitchen, lounge with fireplace, dining room, library, high-speed WiFi."
+      },
+      "exterieur": {
+        "title": "Outdoors & Gardens",
+        "desc": "Infinity pool, panoramic terraces, Mediterranean gardens, fire pit area."
+      },
+      "bienEtre": {
+        "title": "Wellness & Hammam",
+        "desc": "Traditional tadelakt hammam, massage area, yoga deck, guided meditation."
+      }
+    },
+    "explore": "Explore",
+    "virtualTourCTA": {
+      "title": "Visit the villa in 360°",
+      "subtitle": "Explore every space as if you were there, from your sofa.",
+      "button": "Start virtual tour"
+    }
+  },
+  "retreats": {
+    "meta": {
+      "title": "Our Retreats - Sakina Rahma",
+      "description": "Discover our wellness retreats in Morocco: winter in the desert, spring renewal, summer serenity, and private stays. Intimate groups, expert guidance."
+    },
+    "hero": {
+      "title": "Our Signature Retreats",
+      "subtitle": "Unique programs designed for your personal transformation, in the exceptional setting of the Ourika Valley."
+    },
+    "filters": {
+      "all": "All",
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "private": "Private"
+    },
+    "list": {
+      "hiverDesert": {
+        "title": "Winter & Desert Retreat",
+        "dates": "Jan 15-22, 2025",
+        "location": "Villa + Merzouga Desert",
+        "price": 12500,
+        "tag": "Limited spots",
+        "facilitator": "Nadia Sabir - Zero Mental Initiator"
+      },
+      "printempsRenouveau": {
+        "title": "Spring Renewal",
+        "dates": "Apr 12-19, 2025",
+        "location": "Sakina Rahma Villa",
+        "price": 9800,
+        "tag": "New",
+        "facilitator": "Nadia Sabir - Zero Mental Initiator"
+      },
+      "eteSerenite": {
+        "title": "Summer Serenity",
+        "dates": "Jun 21-28, 2025",
+        "location": "Sakina Rahma Villa",
+        "price": 8900,
+        "facilitator": "Nadia Sabir - Zero Mental Initiator"
+      },
+      "automneEquilibre": {
+        "title": "Autumn Balance",
+        "dates": "Oct 13-20, 2025",
+        "location": "Sakina Rahma Villa",
+        "price": 9500,
+        "tag": "Filling fast",
+        "facilitator": "Nadia Sabir - Zero Mental Initiator"
+      },
+      "nouvelAn": {
+        "title": "Conscious New Year",
+        "dates": "Dec 28 - Jan 4, 2026",
+        "location": "Villa + Merzouga Desert",
+        "price": 11000,
+        "tag": "Special event",
+        "facilitator": "Nadia Sabir - Zero Mental Initiator"
+      },
+      "privee": {
+        "title": "Private Custom Stay",
+        "dates": "Dates of your choice",
+        "location": "Sakina Rahma Villa",
+        "price": 15000,
+        "tag": "Privatization",
+        "facilitator": "Custom program"
+      }
+    },
+    "privateCTA": {
+      "title": "Want a custom retreat?",
+      "subtitle": "Privatize the villa for your friends group, company or event. 100% personalized program.",
+      "button": "Request a quote"
+    }
+  },
+  "villa": {
+    "chambres": {
+      "meta": {
+        "title": "Rooms & Suites - Sakina Rahma",
+        "description": "Discover our 4 exceptional rooms: Atlas Suite, Ourika Room, Tizi Room and Sahara Room. All with views, premium bedding and private bathrooms."
+      },
+      "hero": {
+        "title": "Our Rooms & Suites",
+        "subtitle": "Four cocoons of softness designed for your rest, with breathtaking views of the Atlas, garden or pool."
+      },
+      "rooms": {
+        "atlas": {
+          "name": "Atlas Suite",
+          "desc": "Our most beautiful suite with grandiose Atlas panorama, king-size bed in washed linen, tadelakt bathroom with freestanding tub and walk-in shower."
+        },
+        "ourika": {
+          "name": "Ourika Room",
+          "desc": "Bright room opening onto the garden, queen-size bed, private tadelakt bathroom, reading corner with view of century-old olive trees."
+        },
+        "tizi": {
+          "name": "Tizi Room",
+          "desc": "Twin room ideal for friends, two comfortable beds, private bathroom, direct access to terrace with infinity pool view."
+        },
+        "sahara": {
+          "name": "Sahara Room",
+          "desc": "Cozy single room for solo retreat, comfortable single bed, private bathroom, mountain view, warm sand-toned ambiance."
+        }
+      },
+      "persons": "persons",
+      "backToVilla": "Back to Villa",
+      "viewDetails": "View details",
+      "cta": {
+        "title": "Ready to book your room?",
+        "subtitle": "Contact us to check availability and arrange your custom stay.",
+        "button": "Book now"
+      }
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact & Booking - Sakina Rahma",
+      "description": "Contact Sakina Rahma to book your retreat, privatize the villa or ask questions. Phone, email, form and Calendly available."
+    },
+    "hero": {
+      "title": "Contact & Booking",
+      "subtitle": "Ready to experience Sakina Rahma? We're here to arrange your custom stay."
+    },
+    "form": {
+      "title": "Send us a message",
+      "fields": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "phone": "Phone (optional)",
+        "subject": "Subject",
+        "message": "Message",
+        "privacy": {
+          "1": "I accept the ",
+          "2": "privacy policy",
+          "3": " and to be contacted by the Sakina Rahma team."
+        }
+      },
+      "placeholders": {
+        "firstName": "Your first name",
+        "lastName": "Your last name",
+        "email": "your@email.com",
+        "phone": "+1 555 000 0000",
+        "subject": "Select a subject",
+        "message": "Describe your project, desired dates, number of participants..."
+      },
+      "subjects": {
+        "retreat": "Book a retreat",
+        "private": "Privatize the villa",
+        "villa": "Villa information",
+        "virtualTour": "Virtual tour",
+        "other": "Other"
+      },
+      "submitting": "Sending...",
+      "submit": "Send message",
+      "success": {
+        "title": "Message sent!",
+        "message": "Thank you for your trust. We'll respond within 24h.",
+        "newMessage": "New message"
+      }
+    },
+    "info": {
+      "title": "Practical Information",
+      "subtitle": "We're available to answer all your questions.",
+      "address": {
+        "title": "Address",
+        "content": "Douar Tizgui, Ourika Valley\nMarrakech, Morocco"
+      },
+      "phone": {
+        "title": "Phone",
+        "content": "+212 6 00 00 00 00"
+      },
+      "email": {
+        "title": "Email",
+        "content": "contact@sakinarahma.com"
+      },
+      "hours": {
+        "title": "Response Hours",
+        "content": "Mon - Fri: 9am - 6pm (GMT+1)"
+      },
+      "calendly": {
+        "title": "Book a Discovery Call",
+        "subtitle": "Choose a slot to discuss your retreat project.",
+        "button": "Schedule appointment"
+      }
+    },
+    "map": {
+      "title": "Sakina Rahma Villa Location",
+      "subtitle": "Located in the heart of Ourika Valley, 45 min from Marrakech"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How to book a retreat?",
+          "answer": "You can book directly via the contact form, by email at contact@sakinarahma.com, or by scheduling a discovery call via Calendly. We'll send you a detailed quote and booking contract."
+        },
+        {
+          "question": "What's included in the retreat price?",
+          "answer": "The price includes full-board accommodation (healthy local meals), access to all villa spaces (pool, hammam, gardens), guidance by Nadia Sabir, transfers from Marrakech, and yoga/meditation equipment."
+        },
+        {
+          "question": "Can I come alone?",
+          "answer": "Absolutely! Most of our participants come alone. It's the essence of our retreats: creating connections between women who don't know each other, in a caring and safe environment."
+        },
+        {
+          "question": "What's the cancellation policy?",
+          "answer": "Free cancellation up to 30 days before the retreat start (full refund). Between 30 and 15 days: 50% refund. Less than 15 days: non-refundable but transferable to a later date under conditions."
+        },
+        {
+          "question": "Is the villa accessible for reduced mobility?",
+          "answer": "The villa has a ground-floor room accessible for reduced mobility and main common areas (lounge, dining, terrace, pool) are accessible. Contact us for more details."
+        }
+      ]
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About Us - Sakina Rahma",
+      "description": "Discover the story of Sakina Rahma, our mission, values and the team guiding your personal transformation in Morocco."
+    },
+    "hero": {
+      "title": "The Story of Sakina Rahma",
+      "subtitle": "A place born from a vision: offering women a sanctuary of transformation in the heart of Morocco."
+    },
+    "story": {
+      "title": "Our Story",
+      "quote": "Sakina means tranquility, serenity. Rahma means mercy, compassion. Together, they embody the essence of this place.",
+      "paragraphs": [
+        "It all began with a deep calling: to create a space where women can let go, reconnect, transform. Nadia Sabir, founder and Zero Mental initiator, traveled the world searching for this perfect place.",
+        "She found it in the Ourika Valley, facing the majestic Atlas peaks. A traditional Moroccan villa, lovingly renovated respecting local architecture and noble materials: tadelakt, zellige, cedar wood, local stone.",
+        "Since 2018, Sakina Rahma has welcomed women from around the world for signature retreats: winter in the desert, spring renewal, summer serenity, autumn balance. Each program is designed as an inner journey, guided by Nadia's expertise and her team.",
+        "Today, over 500 women have experienced Sakina Rahma. Each leaves with her own keys, her own transformation, and often... the desire to return."
+      ]
+    },
+    "missionValues": {
+      "title": "Our Mission & Values",
+      "subtitle": "Six pillars guiding every detail of your experience.",
+      "values": {
+        "authenticity": {
+          "title": "Authenticity",
+          "desc": "Respect for Moroccan traditions, noble materials, local cuisine. Every detail honors the place and its history."
+        },
+        "nature": {
+          "title": "Connection to Nature",
+          "desc": "Atlas views, Mediterranean gardens, sunrise over olive trees. Nature is our first therapist."
+        },
+        "sisterhood": {
+          "title": "Sisterhood",
+          "desc": "Groups of 10 maximum to create true connection, trust, a safe space where each woman can be herself."
+        },
+        "transformation": {
+          "title": "Lasting Transformation",
+          "desc": "Beyond momentary well-being, we offer concrete tools (Zero Mental, meditation, yoga) for change that lasts."
+        },
+        "safety": {
+          "title": "Safety & Care",
+          "desc": "Secure environment, absolute confidentiality, expert guidance. You're in good hands."
+        },
+        "joy": {
+          "title": "Joy & Lightness",
+          "desc": "Transformation can be joyful. Laughter, sharing, culinary delights, moments of grace. Life is beautiful here."
+        }
+      }
+    },
+    "team": {
+      "title": "The Sakina Rahma Team",
+      "subtitle": "Passionate experts united by one vision: your fulfillment.",
+      "nadia": {
+        "role": "Founder & Zero Mental Initiator",
+        "bio": "Nadia has guided women to their essence for 15 years. Her unique approach combines neuroscience, spirituality and Moroccan wisdom."
+      },
+      "fatima": {
+        "role": "Head Chef & Nutritionist",
+        "bio": "Fatima elevates local produce to create living, colorful cuisine that nourishes body and soul."
+      },
+      "amina": {
+        "role": "Yoga Teacher & Ayurveda Therapist",
+        "bio": "Amina adapts each practice to your needs of the moment. Her therapeutic touch releases deep tensions."
+      },
+      "certifications": "Certifications"
+    }
+  },
+  "legal": {
+    "mentions": {
+      "title": "Legal Notice",
+      "description": "Legal notice for Sakina Rahma website - Retreat Villa in Morocco.",
+      "sections": {
+        "editeur": {
+          "title": "Publisher",
+          "content": "The website sakinarahma.com is published by Nadia Sabir, sole proprietorship registered at the Marrakech Trade Register under number RC 123456, headquartered at Douar Tizgui, Ourika Valley, Marrakech, Morocco. Publication Director: Nadia Sabir. Contact: contact@sakinarahma.com"
+        },
+        "hebergement": {
+          "title": "Hosting",
+          "content": "The website is hosted by Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA. https://vercel.com"
+        },
+        "propriete": {
+          "title": "Intellectual Property",
+          "content": "All website content (texts, images, graphics, logo, icons, layout, code) is the exclusive property of Sakina Rahma / Nadia Sabir, unless otherwise stated. Any reproduction, representation, modification, publication, total or partial adaptation is prohibited without prior written authorization."
+        },
+        "donnees": {
+          "title": "Personal Data",
+          "content": "In accordance with GDPR and Moroccan Law 09-08, you have the right to access, rectify, erase, limit, port and oppose data concerning you. To exercise these rights: contact@sakinarahma.com. Data collected via the contact form is kept for a maximum of 3 years."
+        },
+        "cookies": {
+          "title": "Cookies",
+          "content": "The site uses technical cookies necessary for its operation (session, language preferences) and analytics cookies (Google Analytics) with your consent. You can manage your preferences at any time via the cookie banner. Maximum retention period: 13 months."
+        },
+        "responsabilite": {
+          "title": "Liability",
+          "content": "Sakina Rahma strives to ensure the accuracy of information published on the site, but cannot guarantee the absence of errors or omissions. Sakina Rahma's liability cannot be engaged for any direct or indirect damage resulting from the use of the site."
+        },
+        "droit": {
+          "title": "Applicable Law",
+          "content": "These legal notices are governed by Moroccan law. In case of dispute, the courts of Marrakech have exclusive jurisdiction."
+        }
+      }
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Privacy policy for Sakina Rahma website - Retreat Villa in Morocco.",
+      "lastUpdated": "Last updated: November 2026",
+      "sections": {
+        "responsable": {
+          "title": "Data Controller",
+          "content": "Nadia Sabir, sole proprietorship, Douar Tizgui, Ourika Valley, Marrakech, Morocco. Email: contact@sakinarahma.com"
+        },
+        "donnees": {
+          "title": "Data Collected",
+          "content": "We collect: first name, last name, email, phone (optional), message via contact form; navigation data (IP address, browser type, pages visited) via Google Analytics with consent; booking data (dates, preferences, number of participants) when requesting a quote."
+        },
+        "finalites": {
+          "title": "Processing Purposes",
+          "content": "Respond to contact and booking requests; send quotes and contracts; manage customer relationships; improve site via navigation analysis (consent required); send newsletter (if subscribed)."
+        },
+        "partage": {
+          "title": "Data Sharing",
+          "content": "Your data is never sold. It may be shared with: technical providers (Vercel, Google Analytics, Calendly) under data processing agreements; authorities if legally required. No transfer outside EU/Morocco without appropriate safeguards."
+        },
+        "duree": {
+          "title": "Retention Period",
+          "content": "Contact data: 3 years after last exchange. Booking data: contract duration + 5 years (accounting obligations). Analytics data: 13 months. Newsletter: until unsubscription."
+        },
+        "droits": {
+          "title": "Your Rights",
+          "content": "Under GDPR and Law 09-08: right to access, rectify, erase, limit, port, oppose, withdraw consent. Exercise: contact@sakinarahma.com. Response within 1 month. Complaint possible to CNDP (Morocco) or CNIL (France)."
+        },
+        "securite": {
+          "title": "Security",
+          "content": "Technical and organizational measures: HTTPS/TLS, firewall, restricted data access, encrypted backups, team training. In case of breach: notification within 72h to authorities and affected persons."
+        },
+        "contact": {
+          "title": "DPO Contact",
+          "content": "For any data questions: Nadia Sabir - contact@sakinarahma.com - +212 6 00 00 00 00"
+        }
+      }
+    }
+  }
+}
